@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Service Fabric Tools for Visual Studio 2026</title>
+<meta name="claude:search" content="A short page describing Service Fabric Tools, a free Visual Studio 2026 extension by Microsoft for creating, building, debugging, and publishing Azure Service Fabric applications. Shows the Marketplace listing with a download link. Also called the Service Fabric Visual Studio Tools.">
+<style>
+  :root { --ink: #1c2330; --muted: #5b6475; --line: #e3e0d8; --blue: #0f5fa8; --paper: #fbfaf7; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--paper); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 960px; margin: 0 auto; padding: 56px 24px 72px; }
+  h1 { font-family: Georgia, serif; font-weight: 600; font-size: clamp(2rem, 4vw, 2.8rem); line-height: 1.15; }
+  h2 { font-family: Georgia, serif; font-weight: 600; font-size: 1.4rem; margin: 0 0 10px; }
+  p { max-width: 62ch; }
+  .lede { color: var(--muted); font-size: 1.1rem; margin: 14px 0 26px; }
+  .btn { display: inline-block; background: var(--blue); color: #fff; text-decoration: none; padding: 12px 20px; border-radius: 6px; font-weight: 600; }
+  .btn:focus-visible { outline: 3px solid #9cc4ec; outline-offset: 3px; }
+  .note { margin-top: 10px; font-size: .92rem; color: var(--muted); }
+  figure { margin-top: 36px; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #fff; }
+  figure img { display: block; width: 100%; height: auto; }
+  section { margin-top: 52px; padding-top: 28px; border-top: 1px solid var(--line); }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  footer { margin-top: 56px; font-size: .9rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Service Fabric Tools for Visual Studio 2026</h1>
+  <p class="lede">Create, build, debug, and publish Azure Service Fabric applications without leaving Visual Studio.</p>
+  <a class="btn" href="https://marketplace.visualstudio.com/items?itemName=ms-azuretools.MicrosoftVisualStudioAzureFabricVsix">Download from the Visual Studio Marketplace</a>
+  <p class="note">Free. Works with Visual Studio 2026 and 2022. Published by Microsoft.</p>
+
+  <figure>
+    <img src="assets/marketplace-download-page.png" alt="The Service Fabric Tools listing on the Visual Studio Marketplace, with the Download button">
+  </figure>
+
+  <section>
+    <h2>What it does</h2>
+    <p>Service Fabric Tools covers the Service Fabric workflow inside Visual Studio, from the first service to a rolling upgrade.</p>
+    <ul style="margin-top:14px">
+      <li><strong>Templates:</strong> create applications and add stateless, stateful, Reliable Actors, and ASP.NET Core services, with the project structure and manifests in place.</li>
+      <li><strong>Build and packaging:</strong> generate Service Fabric application packages with MSBuild and validate them. The same targets work in CI/CD pipelines.</li>
+      <li><strong>Local debugging:</strong> deploy to a local cluster and use breakpoints, stepping, and runtime inspection on your service code.</li>
+      <li><strong>Deployment configuration:</strong> manage environment-specific parameters and reusable publish profiles.</li>
+      <li><strong>Publishing:</strong> publish to a local cluster, a remote cluster, or clusters hosted in Azure.</li>
+      <li><strong>Upgrades:</strong> publish new application versions and configure rolling upgrade settings.</li>
+      <li><strong>Diagnostic events:</strong> view and filter application diagnostic events inside Visual Studio.</li>
+      <li><strong>Containers and .NET:</strong> run container images and guest executables alongside .NET services in one application.</li>
+    </ul>
+  </section>
+
+  <footer>This is an unofficial write-up. Service Fabric Tools is published by Microsoft.</footer>
+</main>
+</body>
+</html>
