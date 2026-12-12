@@ -8,6 +8,8 @@ Create, build, debug, and publish Azure Service Fabric applications without leav
 
 ![Workflow: Create, Build, Debug, Publish, Upgrade](assets/workflow.svg)
 
+![Visual Studio Marketplace listing for Service Fabric Tools](assets/marketplace-listing.webp)
+
 ## What it does
 
 - **Templates:** create applications and add stateless, stateful, Reliable Actors, and ASP.NET Core services.
